@@ -5,120 +5,70 @@ A modern, responsive website for the **RRR Contest** (Refine • Recode • Rebu
 ## 📋 Project Overview
 
 This website guides contestants through a two-round programming competition:
-- **Round 1**: Debugging Challenge (Select language → Kahoot quiz)
+- **Round 1**: Debugging Challenge (Select language → Wayground registration)
 - **Round 2**: Optimization Challenge (HackerRank contest)
 
 ## 📁 File Structure
 
 ```
-RRR contest/
-├── index.html          # Landing page with event details
-├── round1.html         # Round 1: Language selection & Kahoot
-├── round2.html         # Round 2: Optimization challenge
-├── style.css           # Modern, responsive styling
-└── README.md           # This file
+RRR/
+├── index.html          # Landing page
+├── round1.html         # Round 1: Language selection & Wayground links
+├── round2.html         # Round 2: Optimization challenge  
+├── style.css           # Responsive styling
+├── logo-removebg-preview.svg  # Logo
+├── preview.html        # Preview page
+├── README.md           # This file
+├── TODO.md             # Task tracking
+└── .gitignore          # Git ignore rules
 ```
 
 ## 🎯 Features
 
 ### Home Page (index.html)
-- Eye-catching hero section with event information
-- Event details (venue, date, time, fee)
-- Contest rounds overview
-- Participation details
-- Registration button linking to CodeChef registration
+- Hero section with contest info
+- Rounds overview
+- CTA buttons
 
 ### Round 1: Debugging (round1.html)
-- Interactive language selection with 8 programming languages:
-  - Python, Java, C++, JavaScript, C#, Go, Rust, C
-- Modal dialog that opens when a language is selected
-- Direct link to language-specific Kahoot quiz
-- Clean UI with emoji icons
+- Language cards: Python 🐍, Java ☕, C++ ⚙️, C 🔧
+- Modal with direct Wayground registration links
+- Responsive design
 
 ### Round 2: Optimization (round2.html)
-- Challenge overview with speed and code quality sections
-- Contest rules (6 key rules)
-- Optimization tips section
-- Direct link to HackerRank platform
+- Challenge details
+- Contest rules
+- Optimization tips
+- HackerRank link
 
-## 🎨 Design Highlights
+## 🎨 Design
+- Purple/indigo gradient theme
+- Fully responsive (mobile-first)
+- Smooth animations
+- Emoji icons
+- No external dependencies
 
-- **Modern Color Scheme**: Purple/indigo gradient with accent colors
-- **Responsive Design**: Works perfectly on desktop, tablet, and mobile
-- **Smooth Animations**: Hover effects and transitions throughout
-- **Accessibility**: Clean typography and high contrast ratios
-- **Fast Load**: Single CSS file, no external dependencies
+## 🚀 Quick Start
+1. Open `index.html` in browser
+2. Navigate via navbar
+3. Test Round 1 language selection
 
-## 🚀 How to Use
+## 🔗 Live Links (Round 1)
+- Python: https://wayground.com/join?gc=00530142
+- Java: https://wayground.com/join?gc=24045278  
+- C: https://wayground.com/join?gc=02954974
+- C++: https://wayground.com/join?gc=63903454
 
-1. **Open the website**:
-   - Open `index.html` in any modern browser
-   - Or set up a local web server and navigate to `http://localhost`
+## 📱 Responsive
+- Desktop, tablet, mobile optimized
+- Single CSS file (style.css)
 
-2. **For Contestants**:
-   - Visit home page to understand the contest
-   - Click "Round 1" to select programming language and access Kahoot
-   - Click "Round 2" to see optimization challenge details and access HackerRank
-   - Use the navigation bar to move between pages
-
-3. **Customization**:
-   - Update Kahoot links in `round1.html` (lines with `kahoot.it`)
-   - Modify HackerRank link in `round2.html` as needed
-   - Adjust event details in `index.html`
-
-## 🔧 Kahoot Quiz Links
-
-Currently set to placeholder links. Update these in `round1.html`:
-
-```javascript
-const kahootLinks = {
-    python: 'https://kahoot.it/?pin=YOUR-PIN',
-    java: 'https://kahoot.it/?pin=YOUR-PIN',
-    // ... add other languages
-};
-```
-
-Replace `YOUR-PIN` with actual Kahoot quiz PINs for each language.
-
-## 📱 Responsive Breakpoints
-
-- **Desktop**: Full grid layout, optimized spacing
-- **Tablet** (≤768px): Adjusted grid columns, flexible layouts
-- **Mobile** (≤480px): Single column, optimized font sizes, full-width buttons
-
-## 🎓 Contest Information
-
-- **Event**: RRR - Refine • Recode • Rebuild
-- **Organizer**: CodeChef GPREC Chapter
-- **Date**: 26 March 2026 (Thursday)
-- **Time**: 2:30 PM – 5:00 PM
-- **Venue**: CSM Labs
-- **Fee**: ₹80 per team
-- **Team Size**: 1-2 members (max one 3rd-year per team)
-
-## 💡 Features to Consider Adding
-
-- Leaderboard page
-- Submit solutions directly from website
-- Timer for each round
-- Scoreboard/Results page
-- Judging criteria details
-- Testimonials from past winners
-- FAQ section
-- Sponsor credits
-
-## 🌐 Browser Support
-
-- Chrome/Edge (latest)
-- Firefox (latest)
-- Safari (latest)
-- Opera (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
-
-## 📞 Contact & Support
-
-For more information about the contest, visit the official CodeChef GPREC Chapter page or contact the event organizers.
+## 📞 Contest Info
+**Event**: RRR - Refine • Recode • Rebuild  
+**Date**: 26 March 2026
+**Time**: 2:30 PM – 5:00 PM
+**Venue**: CSM Labs  
+**Fee**: ₹80/team
 
 ---
-
-**Made with ❤️ for CodeChef GPREC RRR Contest**
+**Made with ❤️ for CodeChef GPREC Chapter**
