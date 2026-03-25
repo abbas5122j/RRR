@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Round 1 - Debugging Challenge | RRR Contest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo-removebg-preview.svg" alt="RRR - CodeChef GPREC" class="logo-img">
+                <span class="logo-text">CodeChef GPREC Chapter</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="round1.html" class="active">Round 1</a></li>
+                <li><a href="round2.html">Round 2</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="round-header">
+        <h1>🔹 Round 1: Debugging Challenge</h1>
+        <p>Find the errors. Break them down. Fix what's broken.</p>
+    </section>
+
+    <section class="language-selection">
+        <div class="container">
+            <h2>Select Your Programming Language</h2>
+            <p class="subtitle">Choose one to start your debugging journey</p>
+            
+            <div class="language-grid">
+                <div class="language-card" onclick="selectLanguage('python')">
+                    <div class="language-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Easy to read, powerful debugging</p>
+                </div>
+
+                <div class="language-card" onclick="selectLanguage('java')">
+                    <div class="language-icon">☕</div>
+                    <h3>Java</h3>
+                    <p>Enterprise-level debugging</p>
+                </div>
+
+                <div class="language-card" onclick="selectLanguage('cpp')">
+                    <div class="language-icon">⚙️</div>
+                    <h3>C++</h3>
+                    <p>Performance and precision</p>
+                </div>
+
+                <div class="language-card" onclick="selectLanguage('c')">
+                    <div class="language-icon">🔧</div>
+                    <h3>C</h3>
+                    <p>Low-level debugging fundamentals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Quiz Link -->
+    <div id="quizModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>🎮 Debug Quiz</h2>
+            <p id="selectedLanguageText"></p>
+            <p class="modal-subtitle">You're all set! Click the button below to start your debug quiz.</p>
+            <a id="quizLink" href="#" class="btn btn-primary btn-large" target="_blank">
+                Launch Quiz
+            </a>
+            <p class="modal-note">💡 Tip: The quiz will open in a new tab. Keep this page open for Round 2.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CodeChef GPREC Chapter. RRR - Refine • Recode • Rebuild</p>
+    </footer>
+
+    <script>
+        const quizLinks = {
+            python: 'https://wayground.com/join?gc=00530142',
+            java: 'https://wayground.com/join?gc=24045278',
+            cpp: 'https://wayground.com/join?gc=63903454',
+            c: 'https://wayground.com/join?gc=02954974'
+        };
+        const languageNames = {
+            python: 'Python',
+            java: 'Java',
+            cpp: 'C++',
+            c: 'C'
+        };
+
+        function selectLanguage(lang) {
+            const modal = document.getElementById('quizModal');
+            const selectedLangText = document.getElementById('selectedLanguageText');
+            const quizLink = document.getElementById('quizLink');
+            selectedLangText.textContent = `You selected: ${languageNames[lang]}`;
+            quizLink.href = quizLinks[lang];
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('quizModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('quizModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+    </script>
+</body>
+</html>

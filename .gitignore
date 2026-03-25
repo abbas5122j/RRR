@@ -1,0 +1,18 @@
+node_modules/
+.env
+.DS_Store
+Thumbs.db
+*.log
+dist/
+build/
+.svg (optional, keep logo-removebg-preview.svg if needed)
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
